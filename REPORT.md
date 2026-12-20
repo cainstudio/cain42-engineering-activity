@@ -1,29 +1,29 @@
 # CAIN Studio Engineering Activity (Auto-updated)
 
-Updated: 2026-12-19 09:57:31Z
+Updated: 2026-12-20 12:26:31Z
 
 ## Public snapshot (verified from GitHub API)
-- Public repos (recent page): 977 fetched (API paginated)
-- Recent public push events (sampled): 176
-- Recent public PR events (sampled): 53
+- Public repos (recent page): 1000 fetched (API paginated)
+- Recent public push events (sampled): 152
+- Recent public PR events (sampled): 28
 - Recent public issue events (sampled): 0
 
 ## Recently updated public repositories
-- [cain42-swarm-circuit-breaker](https://github.com/cainstudio/cain42-swarm-circuit-breaker) — CAIN-42 Swarm Circuit Breaker (Open Core): deterministic loop/cost/depth evaluator for C42-2027-08. (updated 2026-12-19)
-- [cain42-superorganism-efficiency](https://github.com/cainstudio/cain42-superorganism-efficiency) — CAIN-42 Superorganism Efficiency Audit (Open Core): deterministic evaluator for C42-2027-05. (updated 2026-12-19)
-- [cain42-memory-poison-ir](https://github.com/cainstudio/cain42-memory-poison-ir) — CAIN-42 Memory Poison Incident Response (Open Core): deterministic evaluator for C42-2027-04. (updated 2026-12-19)
-- [CAIN-42-PROJECT-GENESIS-INFINITY](https://github.com/cainstudio/CAIN-42-PROJECT-GENESIS-INFINITY) — CAIN-42 Project Genesis ∞: baseline re-check of RSI-SO-2, causal bottleneck map, and GENESIS-INF-1 ( (updated 2026-12-18)
-- [cain-42-rsi-mission-2026-12-12](https://github.com/cainstudio/cain-42-rsi-mission-2026-12-12) — CAIN-42 RSI evidence: V2 beats the human-designed mechanism (+0.1389/+0.1478, 0.70x ops, 0 FP); veri (updated 2026-12-18)
-- [cain42-lsd-large-scale-discovery](https://github.com/cainstudio/cain42-lsd-large-scale-discovery) — CAIN-42 LSD: large-scale compositional program discovery + recursive-improvement engine (development (updated 2026-12-18)
-- [cain42-rsi-evidence-atlas](https://github.com/cainstudio/cain42-rsi-evidence-atlas) — CAIN-42 RSI evidence atlas: every candidate RSI claim (757, duplicates not counted) classified into  (updated 2026-12-18)
-- [cain43-rsi-improver-001](https://github.com/cainstudio/cain43-rsi-improver-001) — RSI-X, the heart of CAIN-42: can an improver get better at discovering, evaluating, selecting and im (updated 2026-12-19)
-- [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) — CAIN-42 RSI-X: recursive self-improvement research evidence (G0-G10). AGI not established. RSI exper (updated 2026-12-19)
-- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 Bleeding-Edge AGI-RSI Superorganism Live Interactive Portal: 60fps On-Load Animations, Daily (updated 2026-12-19)
-- [cain42-mcpgate-core](https://github.com/cainstudio/cain42-mcpgate-core) — CAIN-42 MCPGate Core (Open Core): default-deny policy enforcement for AI agent tool calls. Allow/den (updated 2026-12-19)
-- [cain42-action-receipts](https://github.com/cainstudio/cain42-action-receipts) — CAIN-42 Action Receipts (Open Core): hash-chained, verifiable receipts for AI agent actions + offlin (updated 2026-12-19)
-- [cain42-falsework](https://github.com/cainstudio/cain42-falsework) — CAIN-42 FALSEWORK (Open Core): deterministic detector for fake or always-pass tests and fabricated v (updated 2026-12-19)
-- [cain42-proofloop](https://github.com/cainstudio/cain42-proofloop) — CAIN-42 PROOFLOOP (Open Core): prove an agent fix with a failing test, a passing rerun, and a verifi (updated 2026-12-19)
-- [cain42-governed-memory](https://github.com/cainstudio/cain42-governed-memory) — CAIN-42 Governed Memory (Open Core): provenance-aware agent memory with write policies and audit log (updated 2026-12-19)
+- [cain42-tool-registry-core](https://github.com/cainstudio/cain42-tool-registry-core) — Tool allowlist/registry for agent tool governance. Open-core. (updated 2026-12-19)
+- [cain42-session-audit-core](https://github.com/cainstudio/cain42-session-audit-core) — Agent session audit timeline with hash-chained events. Open-core. (updated 2026-12-19)
+- [cain42-prompt-firewall-core](https://github.com/cainstudio/cain42-prompt-firewall-core) — Prompt Firewall Core: prompt-injection input gate for AI agents. Open-core. (updated 2026-12-19)
+- [cain42-gate](https://github.com/cainstudio/cain42-gate) — cain-gate CLI: unified policy check for CAIN-42 agent gates. Open-core. (updated 2026-12-19)
+- [cain42-policy-schema-core](https://github.com/cainstudio/cain42-policy-schema-core) — Shared policy schema for CAIN-42 agent gates. Open-core. (updated 2026-12-19)
+- [cain42-open-core-roadmap](https://github.com/cainstudio/cain42-open-core-roadmap) — CAIN-42 open-core evolution roadmap (public execution tracker). (updated 2026-12-19)
+- [cain42-retry-guard-core](https://github.com/cainstudio/cain42-retry-guard-core) — Retry/attempt limit guard for agent actions. Open-core. (updated 2026-12-19)
+- [cain42-pii-redactor-core](https://github.com/cainstudio/cain42-pii-redactor-core) — PII redaction for agent inputs/outputs. Open-core. (updated 2026-12-19)
+- [cain42-egress-guard-core](https://github.com/cainstudio/cain42-egress-guard-core) — Egress allowlist/denylist guard for agent network access. Open-core. (updated 2026-12-19)
+- [cain42-webhook-sig-core](https://github.com/cainstudio/cain42-webhook-sig-core) — Webhook signature sign/verify (HMAC SHA-256). Open-core. (updated 2026-12-19)
+- [cain42-schemagate-core](https://github.com/cainstudio/cain42-schemagate-core) — JSON Schema Gate Core for agent I/O validation. Open-core. (updated 2026-12-19)
+- [cain42-budget-guard-core](https://github.com/cainstudio/cain42-budget-guard-core) — Budget/Cost Guard Core for agent actions. Open-core. (updated 2026-12-19)
+- [cain42-rate-quota-core](https://github.com/cainstudio/cain42-rate-quota-core) — Rate/Quota Guard Core for agent actions. Open-core. (updated 2026-12-19)
+- [cain42-keystone](https://github.com/cainstudio/cain42-keystone) — KEYSTONE Open-Core: verify fixes with independent reference tests, safety guard, and evidence bundle (updated 2026-12-19)
+- [cain42-supplychain-provenance-core](https://github.com/cainstudio/cain42-supplychain-provenance-core) — Supply-Chain Provenance Core: hashed build manifests for artifacts and materials. Open-core. (updated 2026-12-19)
 
 ## Notes
 - This report shows **public GitHub API activity** only. It does not fabricate private contribution counts.
