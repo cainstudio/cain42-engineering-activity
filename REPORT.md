@@ -1,11 +1,11 @@
 # CAIN Studio Engineering Activity (Auto-updated)
 
-Updated: 2026-12-21 15:32:55Z
+Updated: 2026-12-22 14:10:07Z
 
 ## Public snapshot (verified from GitHub API)
 - Public repos (recent page): 1000 fetched (API paginated)
-- Recent public push events (sampled): 172
-- Recent public PR events (sampled): 30
+- Recent public push events (sampled): 174
+- Recent public PR events (sampled): 4
 - Recent public issue events (sampled): 0
 
 ## Recently updated public repositories
