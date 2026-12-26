@@ -1,17 +1,17 @@
 # CAIN Studio Engineering Activity (Auto-updated)
 
-Updated: 2026-12-25 13:55:44Z
+Updated: 2026-12-26 13:14:44Z
 
 ## Public snapshot (verified from GitHub API)
 - Public repos (recent page): 1000 fetched (API paginated)
-- Recent public push events (sampled): 182
-- Recent public PR events (sampled): 4
+- Recent public push events (sampled): 204
+- Recent public PR events (sampled): 30
 - Recent public issue events (sampled): 0
 
 ## Recently updated public repositories
-- [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) — CAIN-42 RSI-X: governed AI research and experimental recursive self-improvement system. Public code, (updated 2026-12-25)
-- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbo (updated 2026-12-25)
-- [CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) — CAIN-42 for investors. Declared certified by Grokbot, an external AI auditor, for reproducibility an (updated 2026-12-25)
+- [CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) — CAIN-42 for investors. Declared certified by Grokbot, an external AI auditor, for reproducibility an (updated 2026-12-26)
+- [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) — CAIN-42 RSI-X: governed AI research and experimental recursive self-improvement system. Public code, (updated 2026-12-26)
+- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbo (updated 2026-12-26)
 - [cain42-tool-registry-core](https://github.com/cainstudio/cain42-tool-registry-core) — Tool allowlist/registry for agent tool governance. Open-core. (updated 2026-12-19)
 - [cain42-session-audit-core](https://github.com/cainstudio/cain42-session-audit-core) — Agent session audit timeline with hash-chained events. Open-core. (updated 2026-12-24)
 - [cain42-prompt-firewall-core](https://github.com/cainstudio/cain42-prompt-firewall-core) — Prompt Firewall Core: prompt-injection input gate for AI agents. Open-core. (updated 2026-12-25)
