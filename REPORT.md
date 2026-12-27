@@ -1,29 +1,29 @@
 # CAIN Studio Engineering Activity (Auto-updated)
 
-Updated: 2026-12-26 13:14:44Z
+Updated: 2026-12-27 13:26:49Z
 
 ## Public snapshot (verified from GitHub API)
-- Public repos (recent page): 1000 fetched (API paginated)
-- Recent public push events (sampled): 204
-- Recent public PR events (sampled): 30
-- Recent public issue events (sampled): 0
+- Public repos (recent page): 794 fetched (API paginated)
+- Recent public push events (sampled): 53
+- Recent public PR events (sampled): 31
+- Recent public issue events (sampled): 1
 
 ## Recently updated public repositories
-- [CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) — CAIN-42 for investors. Declared certified by Grokbot, an external AI auditor, for reproducibility an (updated 2026-12-26)
-- [cain-42-rsi-x](https://github.com/cainstudio/cain-42-rsi-x) — CAIN-42 RSI-X: governed AI research and experimental recursive self-improvement system. Public code, (updated 2026-12-26)
-- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbo (updated 2026-12-26)
-- [cain42-tool-registry-core](https://github.com/cainstudio/cain42-tool-registry-core) — Tool allowlist/registry for agent tool governance. Open-core. (updated 2026-12-19)
+- [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) — Checkable results of CAIN-42 RSI-X, an experimental platform for governed recursive self-improvement (updated 2026-12-27)
+- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Reproducibility and evidence integrity certified by Grokbo (updated 2026-12-27)
 - [cain42-session-audit-core](https://github.com/cainstudio/cain42-session-audit-core) — Agent session audit timeline with hash-chained events. Open-core. (updated 2026-12-24)
-- [cain42-prompt-firewall-core](https://github.com/cainstudio/cain42-prompt-firewall-core) — Prompt Firewall Core: prompt-injection input gate for AI agents. Open-core. (updated 2026-12-25)
-- [cain42-gate](https://github.com/cainstudio/cain42-gate) — cain-gate CLI: unified policy check for CAIN-42 agent gates. Open-core. (updated 2026-12-24)
-- [cain42-policy-schema-core](https://github.com/cainstudio/cain42-policy-schema-core) — Shared policy schema for CAIN-42 agent gates. Open-core. (updated 2026-12-19)
 - [cain42-open-core-roadmap](https://github.com/cainstudio/cain42-open-core-roadmap) — CAIN-42 open-core evolution roadmap (public execution tracker). (updated 2026-12-19)
-- [cain42-retry-guard-core](https://github.com/cainstudio/cain42-retry-guard-core) — Retry/attempt limit guard for agent actions. Open-core. (updated 2026-12-19)
-- [cain42-pii-redactor-core](https://github.com/cainstudio/cain42-pii-redactor-core) — PII redaction for agent inputs/outputs. Open-core. (updated 2026-12-24)
-- [cain42-egress-guard-core](https://github.com/cainstudio/cain42-egress-guard-core) — Egress allowlist/denylist guard for agent network access. Open-core. (updated 2026-12-19)
-- [cain42-webhook-sig-core](https://github.com/cainstudio/cain42-webhook-sig-core) — Webhook signature sign/verify (HMAC SHA-256). Open-core. (updated 2026-12-24)
-- [cain42-schemagate-core](https://github.com/cainstudio/cain42-schemagate-core) — JSON Schema Gate Core for agent I/O validation. Open-core. (updated 2026-12-19)
-- [cain42-budget-guard-core](https://github.com/cainstudio/cain42-budget-guard-core) — Budget/Cost Guard Core for agent actions. Open-core. (updated 2026-12-24)
+- [cain42-action-receipt-core](https://github.com/cainstudio/cain42-action-receipt-core) — Action Receipt Core: hash-chained action/decision receipts with verify and replay. Open-core. (updated 2026-12-24)
+- [.github](https://github.com/cainstudio/.github) — CAIN-42 organization profile (updated 2026-12-26)
+- [cain42-tooldef-review-core](https://github.com/cainstudio/cain42-tooldef-review-core) — ToolDef Review Core: risk-scan MCP/tool definitions before approval. Open-core. (updated 2026-12-19)
+- [cain42-trustledger-core](https://github.com/cainstudio/cain42-trustledger-core) — TrustLedger Core: deterministic per-agent trust scoring and gating. Open-core. (updated 2026-12-24)
+- [cain42-state-reconciliation](https://github.com/cainstudio/cain42-state-reconciliation) —  (updated 2026-12-19)
+- [cain42-mcc](https://github.com/cainstudio/cain42-mcc) —  (updated 2026-12-19)
+- [cain42-onememory-vault](https://github.com/cainstudio/cain42-onememory-vault) —  (updated 2026-12-19)
+- [cain42-agentscam-shield](https://github.com/cainstudio/cain42-agentscam-shield) —  (updated 2026-12-19)
+- [cain42-creator-provenance-studio](https://github.com/cainstudio/cain42-creator-provenance-studio) —  (updated 2026-12-19)
+- [cain42-proof-working-ai-employee](https://github.com/cainstudio/cain42-proof-working-ai-employee) — CAIN-42 Proof-Working AI Employee (Open Core): evaluator for C42-2027-15. (updated 2026-12-19)
+- [cain42-board-governance-pack](https://github.com/cainstudio/cain42-board-governance-pack) — CAIN-42 Board Agent Governance Pack (Open Core): evaluator for C42-2027-14. (updated 2026-12-19)
 
 ## Notes
 - This report shows **public GitHub API activity** only. It does not fabricate private contribution counts.
