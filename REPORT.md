@@ -1,19 +1,19 @@
 # CAIN Studio Engineering Activity (Auto-updated)
 
-Updated: 2026-12-29 15:06:32Z
+Updated: 2026-12-30 14:26:32Z
 
 ## Public snapshot (verified from GitHub API)
 - Public repos (recent page): 799 fetched (API paginated)
-- Recent public push events (sampled): 78
-- Recent public PR events (sampled): 164
+- Recent public push events (sampled): 82
+- Recent public PR events (sampled): 165
 - Recent public issue events (sampled): 0
 
 ## Recently updated public repositories
 - [cain-42-packing-replication](https://github.com/cainstudio/cain-42-packing-replication) — A 15-second test against our own system: a published packing rule from 2002 beats CAIN-42's formulas (updated 2026-12-29)
 - [cain-42-reproduce-cycle-1](https://github.com/cainstudio/cain-42-reproduce-cycle-1) — Repeat one CAIN-42 research cycle yourself: exact programs, raw data, checker. Exploratory first-ord (updated 2026-12-29)
-- [cain-42-parent-selection-comparison](https://github.com/cainstudio/cain-42-parent-selection-comparison) — Frozen head-to-head of parent-selection rules: CAIN-42 vs OpenEvolve and Darwin Godel Machine. Four  (updated 2026-12-29)
-- [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) — RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed (updated 2026-12-29)
-- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Latest external AI audit: Scan 16, 28 December 2026, QUALI (updated 2026-12-29)
+- [cain-42-parent-selection-comparison](https://github.com/cainstudio/cain-42-parent-selection-comparison) — Frozen head-to-head of parent-selection rules: CAIN-42 vs OpenEvolve and Darwin Godel Machine. Four  (updated 2026-12-30)
+- [cain-42-public-evidence](https://github.com/cainstudio/cain-42-public-evidence) — RSI (recursive self-improvement) evidence by CAIN Studio: public score tables, check program, signed (updated 2026-12-30)
+- [cain-42-agi-rsi-portal](https://github.com/cainstudio/cain-42-agi-rsi-portal) — CAIN-42 live interactive research portal. Latest external AI audit: Scan 16, 28 December 2026, QUALI (updated 2026-12-30)
 - [cain-42-external-review-ledger](https://github.com/cainstudio/cain-42-external-review-ledger) — CAIN-42 external review status as data: 1 paid scoped review (Amanda; independence not established), (updated 2026-12-28)
 - [cain42-governance-attack-suite](https://github.com/cainstudio/cain42-governance-attack-suite) — Default-deny research runner for CAIN-42 with 37 tests that try to bypass it. Not the production MCP (updated 2026-12-28)
 - [cain42-rsi-portal](https://github.com/cainstudio/cain42-rsi-portal) — Interactive CAIN-42 evidence portal: experiments, transfer tests and negative results from sealed re (updated 2026-12-29)
